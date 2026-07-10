@@ -2,11 +2,11 @@
 
 > **TAGLINE**: "Transform Pixels. Protect Images."
 
-PIXELCRYPT is an educational, interactive platform designed to demonstrate reversible image obfuscation and encryption via direct pixel array manipulation. Built using Python, NumPy, Pillow, and Streamlit, the application exposes deterministic spatial shuffling and algebraic transformations that can completely scramble an image and restore it bit-for-bit using matching keys.
+PIXELCRYPT is an interactive platform designed to demonstrate reversible image obfuscation and encryption via direct pixel array manipulation. Built using Python, NumPy, Pillow, and Streamlit, the application exposes deterministic spatial shuffling and algebraic transformations that can completely scramble an image and restore it bit-for-bit using matching keys.
 
 ---
 
-## SkillCraft Cybersecurity Task
+## Objective
 
 - **Problem Statement**: Digital images are represented using numerical pixel values. Reversible transformations can modify pixel values and positions to create an obfuscated representation.
 - **Objective**: Develop a simple educational image encryption tool using pixel manipulation and support operations such as swapping pixel values, applying mathematical shifts, and rearranging spatial positions, with the capability to perfectly decrypt and recover the original.
@@ -71,37 +71,6 @@ Higher entropy indicates a more uniform distribution of values (typical of noise
 > *Shannon entropy measures uncertainty in the distribution of pixel component values. Higher entropy can indicate a more varied distribution, but entropy alone does not prove cryptographic security.*
 
 ---
-
-## Project Architecture
-```
-pixelcrypt/
-├── .github/workflows/ci.yml   # GitHub Actions Continuous Integration
-├── assets/style.css            # Dark theme CSS variables & style rules
-├── data/
-│   ├── input/                  # Folder for original images
-│   ├── encrypted/              # Target directory for encrypted PNGs + Metadata
-│   └── decrypted/              # Target directory for decrypted PNGs
-├── scripts/
-│   ├── encrypt_image.py        # CLI Image Encryption Script
-│   └── decrypt_image.py        # CLI Image Decryption Script
-├── src/
-│   ├── app/app.py              # Streamlit Web Dashboard
-│   ├── encryption/             # Core Cryptographic Engines
-│   │   ├── pixel_swap.py
-│   │   ├── mathematical_cipher.py
-│   │   ├── permutation_cipher.py
-│   │   └── encryption_engine.py
-│   ├── image/                  # Loader, Analyzer and Compare modules
-│   │   ├── image_loader.py
-│   │   └── image_analysis.py
-│   └── utils/                  # Logger, configs, and json metadata
-│       ├── config.py
-│       ├── logger.py
-│       └── metadata.py
-├── tests/                      # Automated test suite
-└── Dockerfile, requirements.txt, Makefile, README.md
-```
-
 ---
 
 ## Installation & Windows Setup
