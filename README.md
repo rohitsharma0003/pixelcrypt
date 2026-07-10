@@ -180,12 +180,4 @@ docker run -p 8501:8501 pixelcrypt
 
 ---
 
-## Security Limitations
-> [!WARNING]
-> This project is designed for **educational demonstrations only**. Direct pixel manipulation is vulnerable to statistical cryptanalysis (such as histogram attack, known-plaintext cryptanalysis, and correlation tests). It **does not** provide secure cryptographic encryption. For production data protection, always utilize standard secure libraries like `cryptography` implementing **AES-256** (with GCM or CBC-HMAC modes).
 
----
-
-## Author
-Senior Developer Portfolio Project.
-"# pixelcrypt" 
