@@ -1,0 +1,38 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+logs/
+*.log
+
+# Project-specific data paths (preserve directories but ignore contents)
+data/input/*
+data/encrypted/*
+data/decrypted/*
+
+# Except gitkeep files
+!data/input/.gitkeep
+!data/encrypted/.gitkeep
+!data/decrypted/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
